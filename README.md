@@ -22,8 +22,6 @@ Most portfolio RAG projects answer questions from a single document source. This
 
 ## Architecture
 
-Full breakdown in [`docs/architecture.md`](docs/architecture.md). Summary:
-
 ```
 Image upload ──► CLIP encoder ──► visual similarity search (ChromaDB)
 Text query   ──► query router ──┬──► metadata lookup (structured filter)
