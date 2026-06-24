@@ -1,0 +1,40 @@
+# Environment & secrets
+.env
+.env.*
+*.key
+huggingface_token.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data (large files — never commit raw datasets or embeddings)
+data/raw/
+data/processed/
+*.parquet
+*.csv
+chroma_db/
+*.sqlite3
+*.db
+
+# Model artifacts
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
+*.log
+
+# Outputs (demo videos, large media — keep small thumbnails only, not raw recordings)
+outputs/raw/
